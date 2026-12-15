@@ -173,7 +173,7 @@ int main () {
     glActiveTexture(GL_TEXTURE1);
     glBindTexture(GL_TEXTURE_2D, tex1);
 
-    // uniform MIX_VAL 
+    // uniform MIX_VAL for frag-shader, mix(,,uMixThirdArg) to change with up/down keys defined in processInput() 
     glUniform1f(glGetUniformLocation(myShader.ID, "uMixThirdArg"), MIX_VAL);
 
     // Transformations
